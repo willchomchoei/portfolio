@@ -1,0 +1,20 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{ '/' | absolute_url }}</loc></url>
+  <url><loc>{{ '/' | absolute_url }}projects/</loc></url>
+  <url><loc>{{ '/' | absolute_url }}projects/the-knowledge-playground/</loc></url>
+  <url><loc>{{ '/' | absolute_url }}projects/the-chair/</loc></url>
+  <url><loc>{{ '/' | absolute_url }}projects/425-telopea/</loc></url>
+  <url><loc>{{ '/' | absolute_url }}projects/the-vertical-spine/</loc></url>
+  <url><loc>{{ '/' | absolute_url }}projects/mama-bao/</loc></url>
+  <url><loc>{{ '/' | absolute_url }}projects/fale-o-tala/</loc></url>
+  <url><loc>{{ '/' | absolute_url }}projects/little-forest/</loc></url>
+  <url><loc>{{ '/' | absolute_url }}projects/kokohinau-station/</loc></url>
+  <url><loc>{{ '/' | absolute_url }}projects/the-chair/process/</loc></url>
+  <url><loc>{{ '/' | absolute_url }}about/</loc></url>
+  <url><loc>{{ '/' | absolute_url }}contact/</loc></url>
+  <url><loc>{{ '/' | absolute_url }}publication/</loc></url>
+</urlset>

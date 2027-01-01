@@ -1,0 +1,22 @@
+---
+layout: null
+---
+# wcurates — Lalitpat (Will) Chomchoei
+
+> Architecture, furniture and graphic design by Lalitpat (Will) Chomchoei, a Master of Architecture student at the University of Sydney.
+
+## Portfolio and research
+
+- [Selected projects by Lalitpat Chomchoei]({{ '/' | absolute_url }}projects/) — Explore eight projects by Lalitpat Chomchoei, from public libraries and housing to furniture and graphic design.
+- [The Knowledge Playground — Lalitpat Chomchoei]({{ '/' | absolute_url }}projects/the-knowledge-playground/) — A public library at the former Sydney Fish Market links a plaza, underground study rooms and a reading tower at Blackwattle Bay.
+- [The Chair — Lalitpat Chomchoei]({{ '/' | absolute_url }}projects/the-chair/) — A steel chair made from salvaged Sydney Fish Market handrails gives a familiar material a second life in The Knowledge Playground.
+- [425 Telopea — Lalitpat Chomchoei]({{ '/' | absolute_url }}projects/425-telopea/) — Apartment buildings frame shared gardens in Telopea, Sydney. Explore the housing plans, models, solar studies and balcony details.
+- [The Vertical Spine: From Ground to Sky — Lalitpat Chomchoei]({{ '/' | absolute_url }}projects/the-vertical-spine/) — A central spine connects studios, workshops and public spaces in a proposed Sydney architecture school. First Award, Rethinking The Future Awards 2026.
+- [Mama bao — Lalitpat Chomchoei]({{ '/' | absolute_url }}projects/mama-bao/) — A portrait of the founder shapes the visual identity of a family mantou shop in Bangkok’s Chinatown, established in 1984.
+- [Fale O Tala — Lalitpat Chomchoei]({{ '/' | absolute_url }}projects/fale-o-tala/) — Three sites in Samoa bring storytelling and making together through fa’a Samoa. New Zealand Student Winner at the 2025 Dulux Colour Awards.
+- [Little Forest — Lalitpat Chomchoei]({{ '/' | absolute_url }}projects/little-forest/) — A timber picnic shelter in Papamoa uses scattered columns and a honeycomb canopy to recreate the shifting light of a forest.
+- [Kokohinau Station — Lalitpat Chomchoei]({{ '/' | absolute_url }}projects/kokohinau-station/) — A papakāinga proposal for 100 residents on Te Teko Road connects homes with shared decks, gardens and community spaces.
+- [Making The Chair — Lalitpat Chomchoei]({{ '/' | absolute_url }}projects/the-chair/process/) — Process sketches and fabrication studies for a chair made from blue handrails salvaged from the Sydney Fish Market.
+- [About Lalitpat (Will) Chomchoei]({{ '/' | absolute_url }}about/) — Lalitpat (Will) Chomchoei explores how people use public spaces through design, research and making at the University of Sydney.
+- [Contact Lalitpat Chomchoei]({{ '/' | absolute_url }}contact/) — Contact Lalitpat (Will) Chomchoei in Sydney for enquiries about architecture, design and research.
+- [Research — Reusing Salvaged Timber Frames]({{ '/' | absolute_url }}publication/) — A 2025 conference paper by Ferdinand Oswald and Lalitpat Chomchoei on reusing salvaged light timber frames in architectural education.
